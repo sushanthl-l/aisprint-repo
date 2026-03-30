@@ -31,7 +31,7 @@ export async function middleware(request: NextRequest) {
   }
   
   if (isPublicRoute && session) {
-    const url = new URL('/', request.url);
+    const url = new URL('/mcqs', request.url);
     return NextResponse.redirect(url);
   }
   
